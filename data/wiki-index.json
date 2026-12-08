@@ -2965,6 +2965,16 @@
     ]
   },
   {
+    "title": "Instructional Sensitivity",
+    "type": "concept",
+    "path": "wiki/concepts/competency-and-assessment/Instructional Sensitivity.md",
+    "aliases": [
+      "教学敏感性",
+      "测评教学敏感度",
+      "教学敏感度"
+    ]
+  },
+  {
     "title": "Language Skills",
     "type": "concept",
     "path": "wiki/concepts/competency-and-assessment/Language Skills.md",
@@ -3183,6 +3193,16 @@
       "分段式结业考试",
       "prozessorientierte Prüfung",
       "gestreckte Abschlussprüfung"
+    ]
+  },
+  {
+    "title": "Proxies for Learning",
+    "type": "concept",
+    "path": "wiki/concepts/competency-and-assessment/Proxies for Learning.md",
+    "aliases": [
+      "学习代理指标",
+      "学习的间接代理指标",
+      "学习代用指标"
     ]
   },
   {
@@ -4646,6 +4666,14 @@
     ]
   },
   {
+    "title": "Learning Organization",
+    "type": "concept",
+    "path": "wiki/concepts/educational-leadership-administration/Learning Organization.md",
+    "aliases": [
+      "学习型组织"
+    ]
+  },
+  {
     "title": "Magnet Schools",
     "type": "concept",
     "path": "wiki/concepts/educational-leadership-administration/Magnet Schools.md",
@@ -5321,6 +5349,15 @@
     ]
   },
   {
+    "title": "Biologism",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Biologism.md",
+    "aliases": [
+      "生物主义",
+      "生物学还原论"
+    ]
+  },
+  {
     "title": "Blind Spot in Observation",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Blind Spot in Observation.md",
@@ -5474,7 +5511,8 @@
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Complexity Reduction.md",
     "aliases": [
-      "复杂性缩减"
+      "复杂性缩减",
+      "复杂性化简"
     ]
   },
   {
@@ -5911,6 +5949,18 @@
     ]
   },
   {
+    "title": "Ethics of Care",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Ethics of Care.md",
+    "aliases": [
+      "关怀伦理",
+      "照料伦理",
+      "关爱伦理",
+      "ethic of care",
+      "care ethics"
+    ]
+  },
+  {
     "title": "Euphemism Treadmill",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Euphemism Treadmill.md",
@@ -6007,6 +6057,16 @@
       "第一级与第二级情感",
       "第一级情感与第二级情感",
       "first-order and second-order emotion"
+    ]
+  },
+  {
+    "title": "Folk-View of Science",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Folk-View of Science.md",
+    "aliases": [
+      "民间科学观",
+      "folk view of science",
+      "民间观点"
     ]
   },
   {
@@ -6615,6 +6675,17 @@
     ]
   },
   {
+    "title": "Observing-Position Epistemology",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Observing-Position Epistemology.md",
+    "aliases": [
+      "观察位置认识论",
+      "观察透镜认识论",
+      "Observing Positions",
+      "Observation Optics"
+    ]
+  },
+  {
     "title": "Ontology",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Ontology.md",
@@ -7008,6 +7079,17 @@
       "聆听退行",
       "听力退行",
       "Regression des Hörens"
+    ]
+  },
+  {
+    "title": "Representational Epistemology",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Representational Epistemology.md",
+    "aliases": [
+      "表象认识论",
+      "旁观者知识观",
+      "spectator view of knowledge",
+      "representational view of knowledge"
     ]
   },
   {
@@ -8065,6 +8147,16 @@
     ]
   },
   {
+    "title": "Evidence-Based Medicine",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Evidence-Based Medicine.md",
+    "aliases": [
+      "循证医学",
+      "EBM",
+      "证据本位医学"
+    ]
+  },
+  {
     "title": "Evidence-Based Policy-Making",
     "type": "concept",
     "path": "wiki/concepts/educational-policy-reform/Evidence-Based Policy-Making.md",
@@ -8312,6 +8404,16 @@
       "实施保真度",
       "fidelity of implementation",
       "implementation quality"
+    ]
+  },
+  {
+    "title": "Implementation Science",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Implementation Science.md",
+    "aliases": [
+      "实施科学",
+      "教育实施科学",
+      "Implementation Science in Education"
     ]
   },
   {
@@ -9016,6 +9118,18 @@
     ]
   },
   {
+    "title": "Scaling Up",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Scaling Up.md",
+    "aliases": [
+      "规模化推广",
+      "教育规模化",
+      "规模化",
+      "Scale-up",
+      "Doubling Up"
+    ]
+  },
+  {
     "title": "School Autonomy",
     "type": "concept",
     "path": "wiki/concepts/educational-policy-reform/School Autonomy.md",
@@ -9641,6 +9755,17 @@
     ]
   },
   {
+    "title": "Cognitive Bias",
+    "type": "concept",
+    "path": "wiki/concepts/educational-psychology/Cognitive Bias.md",
+    "aliases": [
+      "认知偏误",
+      "认知偏差",
+      "固有认知偏误",
+      "Inherent Cognitive Biases"
+    ]
+  },
+  {
     "title": "Cognitive Complexity Index",
     "type": "concept",
     "path": "wiki/concepts/educational-psychology/Cognitive Complexity Index.md",
@@ -9959,6 +10084,14 @@
     ]
   },
   {
+    "title": "IKEA Effect",
+    "type": "concept",
+    "path": "wiki/concepts/educational-psychology/IKEA Effect.md",
+    "aliases": [
+      "宜家效应"
+    ]
+  },
+  {
     "title": "Illusion of Competence",
     "type": "concept",
     "path": "wiki/concepts/educational-psychology/Illusion of Competence.md",
@@ -9977,6 +10110,16 @@
     "path": "wiki/concepts/educational-psychology/Independent Knowing.md",
     "aliases": [
       "独立认知"
+    ]
+  },
+  {
+    "title": "Instructional Psychology",
+    "type": "concept",
+    "path": "wiki/concepts/educational-psychology/Instructional Psychology.md",
+    "aliases": [
+      "Unterrichtspsychologie",
+      "教学心理学",
+      "Lern- und Unterrichtspsychologie"
     ]
   },
   {
@@ -12715,6 +12858,16 @@
     ]
   },
   {
+    "title": "Competence-Oriented Teaching",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Competence-Oriented Teaching.md",
+    "aliases": [
+      "Kompetenzorientierter Unterricht",
+      "能力导向教学",
+      "素养导向教学"
+    ]
+  },
+  {
     "title": "Concept Mapping",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Concept Mapping.md",
@@ -12999,11 +13152,33 @@
     ]
   },
   {
+    "title": "General Subject Didactics",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/General Subject Didactics.md",
+    "aliases": [
+      "Allgemeine Fachdidaktik",
+      "一般学科教学论",
+      "普通学科教学论",
+      "Comparative Didactics",
+      "Vergleichende Didaktik",
+      "Didactique comparative"
+    ]
+  },
+  {
     "title": "Goal Commitment",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Goal Commitment.md",
     "aliases": [
       "目标承诺"
+    ]
+  },
+  {
+    "title": "Goldilocks Principle",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Goldilocks Principle.md",
+    "aliases": [
+      "金发姑娘原则",
+      "最优挑战区间"
     ]
   },
   {
@@ -13241,6 +13416,15 @@
       "listening-centred learning",
       "silent participation",
       "沉默参与"
+    ]
+  },
+  {
+    "title": "Load Reduction Instruction",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Load Reduction Instruction.md",
+    "aliases": [
+      "减负教学",
+      "认知负荷减负教学"
     ]
   },
   {
@@ -13695,7 +13879,8 @@
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Spirals of Inquiry.md",
     "aliases": [
-      "探究螺旋"
+      "探究螺旋",
+      "Spiral of Inquiry"
     ]
   },
   {
@@ -14040,7 +14225,8 @@
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Worked Examples.md",
     "aliases": [
-      "样例学习"
+      "样例学习",
+      "样例教学"
     ]
   },
   {
@@ -14060,7 +14246,9 @@
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Aptitude-treatment Interactions.md",
     "aliases": [
-      "能力与教学交互作用"
+      "能力与教学交互作用",
+      "性向-处理交互作用",
+      "ATI"
     ]
   },
   {
@@ -14328,6 +14516,14 @@
       "optimal experience",
       "flow state",
       "flow theory"
+    ]
+  },
+  {
+    "title": "Human Cognitive Architecture",
+    "type": "concept",
+    "path": "wiki/concepts/learning-science-cognitive-science/Human Cognitive Architecture.md",
+    "aliases": [
+      "人类认知架构"
     ]
   },
   {
@@ -14825,7 +15021,8 @@
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Study Skills Programs.md",
     "aliases": [
-      "学习技能项目"
+      "学习技能项目",
+      "学习技能训练项目"
     ]
   },
   {
@@ -16743,6 +16940,18 @@
       "预判性治理",
       "先发制人的学生治理",
       "preemptive student governance"
+    ]
+  },
+  {
+    "title": "Principal-Agent Problem",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/Principal-Agent Problem.md",
+    "aliases": [
+      "委托代理问题",
+      "委托—代理难题",
+      "委托代理难题",
+      "Principal-Agent Dilemma",
+      "Agency Problem"
     ]
   },
   {
@@ -19097,6 +19306,16 @@
     ]
   },
   {
+    "title": "Selection Bias",
+    "type": "concept",
+    "path": "wiki/concepts/research-methodology/Selection Bias.md",
+    "aliases": [
+      "选择偏差",
+      "选择性偏倚",
+      "自选择偏差"
+    ]
+  },
+  {
     "title": "Self-report Bias",
     "type": "concept",
     "path": "wiki/concepts/research-methodology/Self-report Bias.md",
@@ -19387,7 +19606,8 @@
     "type": "concept",
     "path": "wiki/concepts/science-communication/Interpretation Community.md",
     "aliases": [
-      "解释共同体"
+      "解释共同体",
+      "解释社群"
     ]
   },
   {
@@ -21326,6 +21546,16 @@
     ]
   },
   {
+    "title": "Ableism",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Ableism.md",
+    "aliases": [
+      "能力主义",
+      "健全中心主义",
+      "ableist"
+    ]
+  },
+  {
     "title": "Betrayal in Research",
     "type": "concept",
     "path": "wiki/concepts/sociology-of-education/Betrayal in Research.md",
@@ -22737,7 +22967,30 @@
     "type": "concept",
     "path": "wiki/concepts/teacher-education/Collective Teacher Efficacy.md",
     "aliases": [
-      "教师集体效能"
+      "教师集体效能",
+      "集体教师效能感"
+    ]
+  },
+  {
+    "title": "Continuing Professional Development",
+    "type": "concept",
+    "path": "wiki/concepts/teacher-education/Continuing Professional Development.md",
+    "aliases": [
+      "持续专业发展",
+      "教师持续专业发展",
+      "CPD",
+      "INSET",
+      "校内持续专业发展"
+    ]
+  },
+  {
+    "title": "Deprofessionalisation",
+    "type": "concept",
+    "path": "wiki/concepts/teacher-education/Deprofessionalisation.md",
+    "aliases": [
+      "去专业化",
+      "教师去专业化",
+      "Deprofessionalization"
     ]
   },
   {
@@ -22989,6 +23242,15 @@
       "教师资格",
       "teacher qualification",
       "teacher credentials"
+    ]
+  },
+  {
+    "title": "Teacher Quality",
+    "type": "concept",
+    "path": "wiki/concepts/teacher-education/Teacher Quality.md",
+    "aliases": [
+      "教师质量",
+      "师资质量"
     ]
   },
   {
@@ -25142,6 +25404,16 @@
     ]
   },
   {
+    "title": "Penrose's Four-Quadrant Framework",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Penrose's Four-Quadrant Framework.md",
+    "aliases": [
+      "Penrose 科学理论四象限分类",
+      "彭罗斯科学理论四象限分类",
+      "科学理论四象限分类"
+    ]
+  },
+  {
     "title": "Phenomenology",
     "type": "theory",
     "path": "wiki/theories/educational-philosophy/Phenomenology.md",
@@ -26868,6 +27140,16 @@
     ]
   },
   {
+    "title": "Public Choice Theory",
+    "type": "theory",
+    "path": "wiki/theories/political-economy-geopolitics/Public Choice Theory.md",
+    "aliases": [
+      "公共选择理论",
+      "公共选择学派",
+      "Public Choice"
+    ]
+  },
+  {
     "title": "Sacrifice Theory",
     "type": "theory",
     "path": "wiki/theories/political-economy-geopolitics/Sacrifice Theory.md",
@@ -27037,6 +27319,16 @@
       "relativist ethics",
       "绝对主义伦理",
       "相对主义伦理"
+    ]
+  },
+  {
+    "title": "Beyond Synthesis Impact Chain",
+    "type": "theory",
+    "path": "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md",
+    "aliases": [
+      "超越综合影响链",
+      "BSIC",
+      "Beyond Synthesis Impact Chain framework"
     ]
   },
   {
@@ -28059,6 +28351,16 @@
     ]
   },
   {
+    "title": "Clear Box Evaluation",
+    "type": "method",
+    "path": "wiki/methods/mixed/Clear Box Evaluation.md",
+    "aliases": [
+      "清晰箱评估",
+      "白箱评估",
+      "Clear-Box Evaluation"
+    ]
+  },
+  {
     "title": "Convergent Design",
     "type": "method",
     "path": "wiki/methods/mixed/Convergent Design.md",
@@ -28097,6 +28399,17 @@
     ]
   },
   {
+    "title": "DIIE Framework",
+    "type": "method",
+    "path": "wiki/methods/mixed/DIIE Framework.md",
+    "aliases": [
+      "DIIE 框架",
+      "DIIE 四步循环",
+      "DIIE 行动循环",
+      "Diagnose, Intervene, Implement, Evaluate"
+    ]
+  },
+  {
     "title": "Explanatory Sequential Design",
     "type": "method",
     "path": "wiki/methods/mixed/Explanatory Sequential Design.md",
@@ -28130,6 +28443,15 @@
     "path": "wiki/methods/mixed/Gating Procedure.md",
     "aliases": [
       "闸门程序"
+    ]
+  },
+  {
+    "title": "Human Performance Technology",
+    "type": "method",
+    "path": "wiki/methods/mixed/Human Performance Technology.md",
+    "aliases": [
+      "人类绩效技术",
+      "HPT"
     ]
   },
   {
@@ -28356,6 +28678,27 @@
       "Bipartite Affiliation Network Analysis",
       "Two-Mode Social Network Analysis",
       "2-Mode SNA"
+    ]
+  },
+  {
+    "title": "Visible Learning G.O.L.D. Model",
+    "type": "method",
+    "path": "wiki/methods/mixed/Visible Learning G.O.L.D. Model.md",
+    "aliases": [
+      "G.O.L.D. Model",
+      "G.O.L.D.模型",
+      "可见的学习G.O.L.D.模型",
+      "GOLD模型"
+    ]
+  },
+  {
+    "title": "Wiggle Tool",
+    "type": "method",
+    "path": "wiki/methods/mixed/Wiggle Tool.md",
+    "aliases": [
+      "微调工具",
+      "摇摆工具",
+      "Cognition Education Wiggle Tool"
     ]
   },
   {
@@ -29038,6 +29381,15 @@
     "aliases": [
       "深度访谈",
       "in-depth interviews"
+    ]
+  },
+  {
+    "title": "Inference to the Best Explanation",
+    "type": "method",
+    "path": "wiki/methods/qualitative/Inference to the Best Explanation.md",
+    "aliases": [
+      "最佳解释推理",
+      "IBE"
     ]
   },
   {
@@ -30448,6 +30800,16 @@
       "CV分析法",
       "CV analysis",
       "curriculum vitae method"
+    ]
+  },
+  {
+    "title": "Delayed Treatment Control Group",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Delayed Treatment Control Group.md",
+    "aliases": [
+      "延迟处理对照组",
+      "延迟处理对照组设计",
+      "等候名单对照设计"
     ]
   },
   {
@@ -33477,6 +33839,14 @@
     ]
   },
   {
+    "title": "George Lilley",
+    "type": "person",
+    "path": "wiki/persons/australia/George Lilley.md",
+    "aliases": [
+      "乔治·利利"
+    ]
+  },
+  {
     "title": "John Biggs",
     "type": "person",
     "path": "wiki/persons/australia/John Biggs.md",
@@ -36265,6 +36635,15 @@
     ]
   },
   {
+    "title": "Paul A. Kirschner",
+    "type": "person",
+    "path": "wiki/persons/netherlands/Paul A. Kirschner.md",
+    "aliases": [
+      "保罗·A·基尔希纳",
+      "保罗·基尔希纳"
+    ]
+  },
+  {
     "title": "Philip J. Idenburg",
     "type": "person",
     "path": "wiki/persons/netherlands/Philip J. Idenburg.md",
@@ -36960,6 +37339,15 @@
     ]
   },
   {
+    "title": "Andrew Sayer",
+    "type": "person",
+    "path": "wiki/persons/uk/Andrew Sayer.md",
+    "aliases": [
+      "Sayer, A.",
+      "安德鲁·塞耶"
+    ]
+  },
+  {
     "title": "Andrew Schonfield",
     "type": "person",
     "path": "wiki/persons/uk/Andrew Schonfield.md",
@@ -37008,6 +37396,15 @@
       "安东尼·吉登斯",
       "Giddens, A.",
       "A. Giddens"
+    ]
+  },
+  {
+    "title": "Arran Hamilton",
+    "type": "person",
+    "path": "wiki/persons/uk/Arran Hamilton.md",
+    "aliases": [
+      "阿兰·汉密尔顿",
+      "Hamilton, Arran"
     ]
   },
   {
@@ -37109,6 +37506,15 @@
     "aliases": [
       "Day, C.",
       "克里斯托弗·戴"
+    ]
+  },
+  {
+    "title": "Daisy Christodoulou",
+    "type": "person",
+    "path": "wiki/persons/uk/Daisy Christodoulou.md",
+    "aliases": [
+      "Christodoulou, D.",
+      "黛西·克里斯托杜卢"
     ]
   },
   {
@@ -38087,6 +38493,16 @@
     ]
   },
   {
+    "title": "Steven Rose",
+    "type": "person",
+    "path": "wiki/persons/uk/Steven Rose.md",
+    "aliases": [
+      "Rose, S.",
+      "Steven Peter Russell Rose",
+      "史蒂文·P·R·罗斯"
+    ]
+  },
+  {
     "title": "Susan L. Robertson",
     "type": "person",
     "path": "wiki/persons/uk/Susan L. Robertson.md",
@@ -38155,6 +38571,15 @@
     "aliases": [
       "托比·格里尼",
       "Greany, T."
+    ]
+  },
+  {
+    "title": "Tom Bennett",
+    "type": "person",
+    "path": "wiki/persons/uk/Tom Bennett.md",
+    "aliases": [
+      "Bennett, T.",
+      "汤姆·贝内特"
     ]
   },
   {
@@ -38415,9 +38840,7 @@
     "type": "person",
     "path": "wiki/persons/us/Alexander Hamilton.md",
     "aliases": [
-      "亚历山大·汉密尔顿",
-      "汉密尔顿",
-      "Hamilton, A."
+      "亚历山大·汉密尔顿"
     ]
   },
   {
@@ -38921,6 +39344,16 @@
       "丹·麦克亚当斯",
       "丹·P·麦克亚当斯",
       "麦克亚当斯"
+    ]
+  },
+  {
+    "title": "Daniel Kahneman",
+    "type": "person",
+    "path": "wiki/persons/us/Daniel Kahneman.md",
+    "aliases": [
+      "Kahneman, D.",
+      "丹尼尔·卡尼曼",
+      "卡尼曼"
     ]
   },
   {
@@ -39606,6 +40039,16 @@
     ]
   },
   {
+    "title": "Gordon Tullock",
+    "type": "person",
+    "path": "wiki/persons/us/Gordon Tullock.md",
+    "aliases": [
+      "Tullock, G.",
+      "戈登·图洛克",
+      "图洛克"
+    ]
+  },
+  {
     "title": "Grover Whitehurst",
     "type": "person",
     "path": "wiki/persons/us/Grover Whitehurst.md",
@@ -40032,6 +40475,16 @@
       "沃尔芬森",
       "James D. Wolfensohn",
       "Wolfensohn, J. D."
+    ]
+  },
+  {
+    "title": "Jennifer R. Morrison",
+    "type": "person",
+    "path": "wiki/persons/us/Jennifer R. Morrison.md",
+    "aliases": [
+      "Morrison, J. R.",
+      "Jennifer Morrison",
+      "詹妮弗·莫里森"
     ]
   },
   {
@@ -41317,6 +41770,16 @@
     ]
   },
   {
+    "title": "Steven M. Ross",
+    "type": "person",
+    "path": "wiki/persons/us/Steven M. Ross.md",
+    "aliases": [
+      "Ross, S. M.",
+      "Steven Ross",
+      "史蒂文·罗斯"
+    ]
+  },
+  {
     "title": "Steven Pinker",
     "type": "person",
     "path": "wiki/persons/us/Steven Pinker.md",
@@ -41908,6 +42371,18 @@
     "subtype": "program"
   },
   {
+    "title": "Revolution School",
+    "type": "fact",
+    "path": "wiki/facts/australia/Revolution School.md",
+    "aliases": [
+      "Revolution School: Putting education to the test",
+      "Revolution School (2016)",
+      "Revolution School (2017)",
+      "革命学校"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Australian College of Educators",
     "type": "fact",
     "path": "wiki/facts/australia/Australian College of Educators.md",
@@ -41945,6 +42420,16 @@
     "aliases": [
       "AERO",
       "澳大利亚教育研究组织"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Australian Education Union",
+    "type": "fact",
+    "path": "wiki/facts/australia/Australian Education Union.md",
+    "aliases": [
+      "AEU",
+      "澳大利亚教育工会"
     ],
     "subtype": "organization"
   },
@@ -42167,6 +42652,17 @@
     "subtype": "policy"
   },
   {
+    "title": "NSW What Works Best",
+    "type": "fact",
+    "path": "wiki/facts/australia/NSW What Works Best.md",
+    "aliases": [
+      "New South Wales What Works Best",
+      "新南威尔士州最有效策略",
+      "新南威尔士州八项最有效策略"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Strong Beginnings Report",
     "type": "fact",
     "path": "wiki/facts/australia/Strong Beginnings Report.md",
@@ -42202,6 +42698,16 @@
       "High Impact Teaching Strategies"
     ],
     "subtype": "policy"
+  },
+  {
+    "title": "Middle Years Literacy and Numeracy Support",
+    "type": "fact",
+    "path": "wiki/facts/australia/Middle Years Literacy and Numeracy Support.md",
+    "aliases": [
+      "MYLNS",
+      "中年段读写与算术支持倡议"
+    ],
+    "subtype": "program"
   },
   {
     "title": "Monash Q Project",
@@ -46080,6 +46586,18 @@
     "subtype": "policy"
   },
   {
+    "title": "Two-Phase Teacher Education in Germany",
+    "type": "fact",
+    "path": "wiki/facts/germany/Two-Phase Teacher Education in Germany.md",
+    "aliases": [
+      "Zweiphasige Lehrerbildung",
+      "德国两阶段师资培养体制",
+      "德国师资培养两阶段体制",
+      "Vorbereitungsdienst"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Vocational Training Act of 2005",
     "type": "fact",
     "path": "wiki/facts/germany/Vocational Training Act of 2005.md",
@@ -49445,6 +49963,16 @@
     "subtype": "organization"
   },
   {
+    "title": "Platform Onderwijs2032",
+    "type": "fact",
+    "path": "wiki/facts/netherlands/Platform Onderwijs2032.md",
+    "aliases": [
+      "Onderwijs2032",
+      "荷兰教育2032平台"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Top Institute for Evidence-Based Education Research",
     "type": "fact",
     "path": "wiki/facts/netherlands/Top Institute for Evidence-Based Education Research.md",
@@ -51228,6 +51756,18 @@
     "subtype": "organization"
   },
   {
+    "title": "Behavioural Insights Team",
+    "type": "fact",
+    "path": "wiki/facts/uk/Behavioural Insights Team.md",
+    "aliases": [
+      "BIT",
+      "行为洞察团队",
+      "Nudge Unit",
+      "助推小组"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "British Association for International and Comparative Education",
     "type": "fact",
     "path": "wiki/facts/uk/British Association for International and Comparative Education.md",
@@ -52340,6 +52880,16 @@
     "subtype": "program"
   },
   {
+    "title": "Fresh Start",
+    "type": "fact",
+    "path": "wiki/facts/uk/Fresh Start.md",
+    "aliases": [
+      "新起点项目",
+      "新起点拼读干预"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Girls Into Science and Technology Project",
     "type": "fact",
     "path": "wiki/facts/uk/Girls Into Science and Technology Project.md",
@@ -52697,6 +53247,16 @@
     "path": "wiki/facts/uk/Talking Time.md",
     "aliases": [
       "说话时间项目"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Teach First",
+    "type": "fact",
+    "path": "wiki/facts/uk/Teach First.md",
+    "aliases": [
+      "先行者教师项目",
+      "Teach First 教师培养项目"
     ],
     "subtype": "program"
   },
@@ -53749,6 +54309,16 @@
     "subtype": "organization"
   },
   {
+    "title": "Baltimore County Public Schools",
+    "type": "fact",
+    "path": "wiki/facts/us/Baltimore County Public Schools.md",
+    "aliases": [
+      "BCPS",
+      "巴尔的摩郡公立学校"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Bell Labs",
     "type": "fact",
     "path": "wiki/facts/us/Bell Labs.md",
@@ -53823,6 +54393,18 @@
       "斯坦福集成系统中心",
       "Stanford Center for Integrated Systems",
       "Stanford CIS"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Center for Research and Reform in Education",
+    "type": "fact",
+    "path": "wiki/facts/us/Center for Research and Reform in Education.md",
+    "aliases": [
+      "CRRE",
+      "Johns Hopkins University Center for Research and Reform in Education",
+      "Center for Research and Reform in Education, Johns Hopkins University",
+      "约翰斯·霍普金斯大学教育研究与改革中心"
     ],
     "subtype": "organization"
   },
@@ -54318,6 +54900,16 @@
       "国家半导体技术推进中心",
       "National Center for the Advancement of Semiconductor Technology",
       "Natcast (NSTC Operator)"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "National Academies of Sciences, Engineering, and Medicine",
+    "type": "fact",
+    "path": "wiki/facts/us/National Academies of Sciences, Engineering, and Medicine.md",
+    "aliases": [
+      "NASEM",
+      "美国国家科学、工程与医学院"
     ],
     "subtype": "organization"
   },
@@ -55487,7 +56079,8 @@
     "type": "fact",
     "path": "wiki/facts/us/Students and Teachers Accessing Tomorrow.md",
     "aliases": [
-      "STAT"
+      "STAT",
+      "师生共赴未来"
     ],
     "subtype": "policy"
   },
@@ -55728,6 +56321,16 @@
     "path": "wiki/facts/us/Blueprint for Student Success.md",
     "aliases": [
       "blueprint-for-student-success"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Center for Learning Technologies in Urban Schools",
+    "type": "fact",
+    "path": "wiki/facts/us/Center for Learning Technologies in Urban Schools.md",
+    "aliases": [
+      "LeTUS",
+      "城市学校学习技术中心"
     ],
     "subtype": "program"
   },
@@ -56006,6 +56609,16 @@
     "subtype": "program"
   },
   {
+    "title": "Head Start",
+    "type": "fact",
+    "path": "wiki/facts/us/Head Start.md",
+    "aliases": [
+      "开端计划",
+      "Head Start Program"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Human Genome Project",
     "type": "fact",
     "path": "wiki/facts/us/Human Genome Project.md",
@@ -56092,6 +56705,16 @@
       "可汗学院智能导师",
       "Khanmigo AI",
       "Khan Academy Khanmigo"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Kids as Global Scientists",
+    "type": "fact",
+    "path": "wiki/facts/us/Kids as Global Scientists.md",
+    "aliases": [
+      "KGS",
+      "儿童作为全球科学家"
     ],
     "subtype": "program"
   },
@@ -56185,6 +56808,17 @@
       "数学恢复方案",
       "Math Recovery Program",
       "US Math Recovery"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Measures of Effective Teaching Project",
+    "type": "fact",
+    "path": "wiki/facts/us/Measures of Effective Teaching Project.md",
+    "aliases": [
+      "MET Project",
+      "MET项目",
+      "有效教学测量项目"
     ],
     "subtype": "program"
   },
@@ -56525,6 +57159,16 @@
       "Read, Write, and Type",
       "读写与打字",
       "读写打字方案"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Reading First",
+    "type": "fact",
+    "path": "wiki/facts/us/Reading First.md",
+    "aliases": [
+      "阅读优先",
+      "阅读优先项目"
     ],
     "subtype": "program"
   },
@@ -57305,6 +57949,16 @@
     "title": "Argument_Hammermeister_2002_Cambridge_Ch10",
     "type": "argument",
     "path": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md"
+  },
+  {
+    "title": "Argument_Heggart_Kolber_2022_Springer",
+    "type": "argument",
+    "path": "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Heggart_Kolber_2022_Springer.md"
+  },
+  {
+    "title": "Argument_Lilley_2022_TeacherExpertise",
+    "type": "argument",
+    "path": "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
   },
   {
     "title": "Argument_Karp_Zamiska_2025_Technological_Republic",
@@ -58472,6 +59126,11 @@
     "path": "wiki/arguments/journal-articles/International Journal of Leadership in Education/Argument_Keddie_2020_IJLE.md"
   },
   {
+    "title": "Argument_Green_2016_IJRME",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+  },
+  {
     "title": "Argument_Pampaka_2016_IJRME",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Pampaka_2016_IJRME.md"
@@ -58600,6 +59259,11 @@
     "title": "Argument_Greene_2018_JEP",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of Educational Psychology/Argument_Greene_2018_JEP.md"
+  },
+  {
+    "title": "Argument_Handley_2021_JFDL",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
   },
   {
     "title": "Argument_VanderKloet_Campisi_2023_JHEPM",
@@ -59177,6 +59841,21 @@
     "path": "wiki/arguments/reports-policy-documents/Argument_Sahlgren_2015_CPS.md"
   },
   {
+    "title": "Argument_Hamilton_Hattie_2021_Corwin",
+    "type": "argument",
+    "path": "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+  },
+  {
+    "title": "Argument_Hattie_Hamilton_2020_AsGoodAsGold",
+    "type": "argument",
+    "path": "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
+  },
+  {
+    "title": "Argument_Hattie_Hamilton_2020_Corwin",
+    "type": "argument",
+    "path": "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+  },
+  {
     "title": "Argument_Cowen_2015_CHESS",
     "type": "argument",
     "path": "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
@@ -59295,6 +59974,11 @@
     "title": "Argument_UIDP_2012_PartnershipContinuum",
     "type": "argument",
     "path": "wiki/arguments/reports-policy-documents/Argument_UIDP_2012_PartnershipContinuum.md"
+  },
+  {
+    "title": "Argument_Hattie_Hamilton_2018_Corwin",
+    "type": "argument",
+    "path": "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
   },
   {
     "title": "Argument_Streeck_Thelen_2005_OUP",
